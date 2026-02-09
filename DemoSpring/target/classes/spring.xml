@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <bean id="dev" class="org.example.Dev" autowire="byType">
+<!--        <property name="age" value="20"/>-->
+<!--        <constructor-arg value="34" />-->
+<!--        <property name="laptop" ref="lap1" />-->
+<!--        <constructor-arg ref="lap1" />-->
+<!--        <property name="comp" ref="com" />-->
+    </bean>
+    <bean id="comp" class="org.example.Laptop"/>
+    <bean id="comp1" class="org.example.Dekstop"  primary="true" />
+
+</beans>
